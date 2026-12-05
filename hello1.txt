@@ -5,3 +5,4 @@ This is the 3rd line.
 5th line edit from local repo.
 6th line added from remote.
 7th line added from remote.
+8th line commited by dev 1.
